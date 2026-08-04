@@ -1,69 +1,25 @@
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🌊 Animated Wave Header
+# Hi 👋, I'm VARNIT
 
-👋 Hi, I'm Varnit Mehra
-💻 Data Analyst | Python Developer | SQL Enthusiast
+### | Data Analysis | Python Programmer | C Programmer | Power BI | SQL | Tableau 
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- 🔭 I'm currently working on **Git, GitHub,Excel, Jupyter Lab, Power BI, Tableau**
 
-🙋 About Me
+- 🌱 I'm currently learning **Artificial Intelligence, Blockchain, Prompt Learning**
 
-📊 Currently working on Data Analytics projects
-🌱 Learning Machine Learning & AI
-💻 Love Python, SQL & Data Visualization
-🚀 Building portfolio projects
-🎯 Goal: Become Data Analyst / Data Scientist
+- 👯 I'm looking to collaborate on **open source projects**
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- 📫 How to reach me **varnitmehra31@gmail.com**
 
-🛠 Tech Stack
+- ⚡ Fun fact **I spend half my coding time learning something new and the other half remembering that I already learned it.**
 
-Python
-SQL
-Excel
-Power BI
-Tableau
-Git
-GitHub
-Pandas
-NumPy
-Matplotlib
-Seaborn
-MySQL
-VS Code
+- 📄 Know about my experiences **[https://drive.google.com/file/d/17hzOGgj6-FRxWR0_dxF2UmuBeoo2v9-V/view?usp=sharing](https://drive.google.com/file/d/17hzOGgj6-FRxWR0_dxF2UmuBeoo2v9-V/view?usp=sharing)**
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://github.com/varnitmehra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="varnitmehra" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/varnit-mehra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="varnit-mehra" height="30" width="40" /></a>
+</p>
 
-📈 GitHub Stats
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/anaconda" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=anaconda" alt="anaconda" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/numpy" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/scikit_learn" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="40" height="40"/> </a></p>
 
-Overall Stats
-Contribution Streak
-Top Languages
-Profile Views
-Followers
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-🏆 GitHub Trophies
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-📂 Featured Projects
-
-🚲 Bike Sales Dashboard
-📊 Sales Analysis
-📈 Data Visualization Projects
-🤖 Python Automation
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-📫 Connect with Me
-
-LinkedIn
-Email
-GitHub
-Portfolio (optional)
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-Animated Footer
