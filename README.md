@@ -12,7 +12,7 @@
 
 - ⚡ Fun fact **I spend half my coding time learning something new and the other half remembering that I already learned it.**
 
-- 📄 Know about my experiences **[https://drive.google.com/file/d/17hzOGgj6-FRxWR0_dxF2UmuBeoo2v9-V/view?usp=sharing](https://drive.google.com/file/d/17hzOGgj6-FRxWR0_dxF2UmuBeoo2v9-V/view?usp=sharing)**
+- 📄 Know about my experiences **[https://drive.google.com/file/d/1C3T0oiJvGaz7FDi0ST1zzFP2n6zgsqoL/view?usp=drivesdk](https://drive.google.com/file/d/1C3T0oiJvGaz7FDi0ST1zzFP2n6zgsqoL/view?usp=drivesdk)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
