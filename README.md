@@ -1,7 +1,8 @@
 <div align="center">
 
-🚀 VARNIT MEHRA
-AI DEVELOPER | DATA ANALYTICS ENTHUSIAST | PYTHON DEVELOPER
+<h1><strong>🚀 VARNIT MEHRA</strong></h1>
+
+<h2><strong>AI DEVELOPER | DATA ANALYTICS ENTHUSIAST | PYTHON DEVELOPER</strong></h2>
 
 Turning Ideas into Intelligent Applications and Data into Insights.
 
@@ -14,7 +15,7 @@ Turning Ideas into Intelligent Applications and Data into Insights.
 
 </div>
 
-👨‍💻 ABOUT ME
+<h1><strong>👨‍💻 ABOUT ME</strong></h1>
 
 Hello! I'm Varnit Mehra, an aspiring Data Analyst and Python Developer passionate about Artificial Intelligence, Data Analytics, and Business Intelligence.
 
@@ -27,8 +28,10 @@ I enjoy building AI-powered applications, exploring datasets, developing interac
 💡 Interested in solving real-world problems through technology.
 🌱 Continuously learning, experimenting, and building projects.
 🤝 Open to collaborations, internships, and exciting opportunities.
-🛠️ TECHNICAL SKILLS
-💻 Programming Languages
+
+<h1><strong>🛠️ TECHNICAL SKILLS</strong></h1>
+
+<h2><strong>💻 Programming Languages</strong></h2>
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -36,7 +39,7 @@ I enjoy building AI-powered applications, exploring datasets, developing interac
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-🤖 AI & Web Development
+<h2><strong>🤖 AI & Web Development</strong></h2>
 
 <p>
 <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
@@ -45,7 +48,7 @@ I enjoy building AI-powered applications, exploring datasets, developing interac
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
 
-📊 Data Analytics & Visualization
+<h2><strong>📊 Data Analytics & Visualization</strong></h2>
 
 <p>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
@@ -56,7 +59,7 @@ I enjoy building AI-powered applications, exploring datasets, developing interac
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 </p>
 
-🗄️ Databases & Development Tools
+<h2><strong>🗄️ Databases & Development Tools</strong></h2>
 
 <p>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
@@ -67,17 +70,18 @@ I enjoy building AI-powered applications, exploring datasets, developing interac
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
-🚀 MY PROJECTS
+<h1><strong>🚀 MY PROJECTS</strong></h1>
 
 Here are my projects showcasing practical experience in AI development, Python programming, Data Analytics, and Business Intelligence.
 
-🤖 01. AI-BASED STUDENT SUPPORT CHATBOT
+<h2><strong>🤖 01. AI-BASED STUDENT SUPPORT CHATBOT</strong></h2>
 
 Tech Stack: Python | Flask | Google Gemini API | SQLite | HTML | CSS
 
 An intelligent student-support platform designed to provide academic assistance through AI-powered conversations and a dedicated administration dashboard.
 
-✨ Key Features
+<h3><strong>✨ Key Features</strong></h3>
+
 AI-powered conversations using Google Gemini API.
 Student registration and secure authentication.
 Context-aware conversations and chat history.
@@ -95,13 +99,14 @@ Skills: AI Integration, Backend Development, Database Management, Authentication
 </a>
 </p>
 
-🎬 02. IMDb & OTT PLATFORM ANALYTICS
+<h2><strong>🎬 02. IMDb & OTT PLATFORM ANALYTICS</strong></h2>
 
 Tech Stack: Python | MySQL | Power BI | Pandas | NumPy | SQL
 
 An end-to-end Business Intelligence project combining IMDb movie data and OTT user behavior to understand movie performance, content popularity, and user engagement.
 
-✨ Key Features
+<h3><strong>✨ Key Features</strong></h3>
+
 Data cleaning and preprocessing using Python.
 MySQL database integration.
 SQL-based business analysis.
@@ -118,13 +123,14 @@ Skills: ETL, Python Data Analysis, SQL, Database Management, and Business Intell
 </a>
 </p>
 
-🎥 03. IMDb MOVIES ANALYTICS
+<h2><strong>🎥 03. IMDb MOVIES ANALYTICS</strong></h2>
 
 Tech Stack: Python | MySQL | Power BI | Tableau | Pandas | NumPy
 
 An end-to-end movie data analytics pipeline that transforms raw IMDb datasets into meaningful insights through database management, exploratory analysis, and interactive visualization.
 
-✨ Key Features
+<h3><strong>✨ Key Features</strong></h3>
+
 MySQL database integration using SQLAlchemy.
 Data cleaning and preprocessing.
 Exploratory Data Analysis (EDA).
@@ -141,13 +147,14 @@ Skills: Python, SQL, EDA, Statistical Analysis, Data Visualization, and Dashboar
 </a>
 </p>
 
-🚴 04. BIKE SALES DATA ANALYSIS DASHBOARD
+<h2><strong>🚴 04. BIKE SALES DATA ANALYSIS DASHBOARD</strong></h2>
 
 Tech Stack: Microsoft Excel | Pivot Tables | Pivot Charts | Slicers
 
 An interactive Excel dashboard developed to analyze customer demographics and purchasing behavior to identify factors influencing bike sales.
 
-✨ Key Features
+<h3><strong>✨ Key Features</strong></h3>
+
 Customer demographic analysis.
 Income versus bike purchase analysis.
 Age-group segmentation.
@@ -163,13 +170,14 @@ Skills: Data Cleaning, Data Transformation, Exploratory Data Analysis, Business 
 </a>
 </p>
 
-👥 05. EMPLOYEE DATA ANALYSIS DASHBOARD
+<h2><strong>👥 05. EMPLOYEE DATA ANALYSIS DASHBOARD</strong></h2>
 
 Tech Stack: Microsoft Excel | HR Analytics | Pivot Tables | Pivot Charts
 
 An interactive HR Analytics dashboard designed to analyze employee demographics, workforce distribution, and employee attrition patterns.
 
-✨ Key Features
+<h3><strong>✨ Key Features</strong></h3>
+
 Total employees and attrition KPIs.
 Department-wise attrition analysis.
 Job-role and education analysis.
@@ -185,13 +193,14 @@ Skills: HR Analytics, Data Visualization, KPI Reporting, Excel Dashboard Develop
 </a>
 </p>
 
-🦠 06. COVID-19 DATA ANALYSIS DASHBOARD
+<h2><strong>🦠 06. COVID-19 DATA ANALYSIS DASHBOARD</strong></h2>
 
 Tech Stack: Microsoft Excel | Data Analysis | Data Visualization
 
 An interactive Excel dashboard designed to analyze COVID-19 statistics across Indian states and provide an overview of pandemic-related trends.
 
-✨ Key Features
+<h3><strong>✨ Key Features</strong></h3>
+
 Total COVID-19 cases.
 Total recoveries and deaths.
 Active cases analysis.
@@ -207,7 +216,8 @@ Skills: Data Cleaning, Excel Analytics, Dashboard Design, KPI Reporting, and Dat
 </a>
 </p>
 
-📈 AREAS OF INTEREST
+<h1><strong>📈 AREAS OF INTEREST</strong></h1>
+
 Domain	Skills & Technologies
 Artificial Intelligence	Google Gemini API, AI-powered applications
 Python Development	Python, Flask, Pandas, NumPy
@@ -216,7 +226,8 @@ Database Management	SQL, MySQL, SQLite
 Business Intelligence	Power BI, Tableau, Excel
 Data Visualization	Interactive Dashboards, KPI Reporting
 Web Development	HTML, CSS, Flask, Jinja2
-📊 GITHUB STATISTICS
+
+<h1><strong>📊 GITHUB STATISTICS</strong></h1>
 
 <p align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=varnitmehra&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -229,7 +240,7 @@ Web Development	HTML, CSS, Flask, Jinja2
 
 <div align="center">
 
-🤝 LET'S CONNECT!
+<h1><strong>🤝 LET'S CONNECT!</strong></h1>
 
 Have an interesting idea or opportunity? Let's connect!
 
@@ -243,12 +254,4 @@ Have an interesting idea or opportunity? Let's connect!
 
 <br/><br/>
 
-💡 LEARN • BUILD • ANALYZE • INNOVATE
-
-Thanks for visiting my profile!
-
-⭐ Feel free to explore my repositories.
-
-Always learning, always building. 🚀
-
-</div>
+<h3><strong>💡 LE
