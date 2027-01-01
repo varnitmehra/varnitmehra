@@ -1,6 +1,6 @@
 <div align="center">
 
-🚀 VARNIT MEHRA
+🚀
 AI DEVELOPER | DATA ANALYTICS ENTHUSIAST | PYTHON DEVELOPER
 
 <p><b>Turning Ideas into Intelligent Applications and Data into Insights.</b></p>
