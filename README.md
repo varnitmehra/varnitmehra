@@ -99,4 +99,156 @@ Skills: AI Integration, Backend Development, Database Management, Authentication
 
 Tech Stack: Python | MySQL | Power BI | Pandas | NumPy | SQL
 
-An
+An end-to-end Business Intelligence project combining IMDb movie data and OTT user behavior to understand movie performance, content popularity, and user engagement.
+
+✨ Key Features
+Data cleaning and preprocessing using Python.
+MySQL database integration.
+SQL-based business analysis.
+Movie genre and ratings analysis.
+User engagement and watch-history analysis.
+Interactive Power BI dashboards.
+KPI reporting and business insights.
+
+Skills: ETL, Python Data Analysis, SQL, Database Management, and Business Intelligence.
+
+<p>
+<a href="https://github.com/varnitmehra/OTT-Platform-Analysis">
+<img src="https://img.shields.io/badge/🚀_VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View OTT Analytics Repository"/>
+</a>
+</p>
+
+🎥 03. IMDb MOVIES ANALYTICS
+
+Tech Stack: Python | MySQL | Power BI | Tableau | Pandas | NumPy
+
+An end-to-end movie data analytics pipeline that transforms raw IMDb datasets into meaningful insights through database management, exploratory analysis, and interactive visualization.
+
+✨ Key Features
+MySQL database integration using SQLAlchemy.
+Data cleaning and preprocessing.
+Exploratory Data Analysis (EDA).
+Movie ratings and revenue analysis.
+Genre and release-year analysis.
+Interactive Power BI dashboard.
+Tableau dashboards and data storytelling.
+
+Skills: Python, SQL, EDA, Statistical Analysis, Data Visualization, and Dashboard Development.
+
+<p>
+<a href="https://github.com/varnitmehra/Movie-Analysis-Interactive-Dashboard">
+<img src="https://img.shields.io/badge/🚀_VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View IMDb Movies Repository"/>
+</a>
+</p>
+
+🚴 04. BIKE SALES DATA ANALYSIS DASHBOARD
+
+Tech Stack: Microsoft Excel | Pivot Tables | Pivot Charts | Slicers
+
+An interactive Excel dashboard developed to analyze customer demographics and purchasing behavior to identify factors influencing bike sales.
+
+✨ Key Features
+Customer demographic analysis.
+Income versus bike purchase analysis.
+Age-group segmentation.
+Commute-distance analysis.
+Regional sales comparisons.
+Interactive Pivot Tables, Charts, and Slicers.
+
+Skills: Data Cleaning, Data Transformation, Exploratory Data Analysis, Business Analytics, and Dashboard Design.
+
+<p>
+<a href="https://github.com/varnitmehra/Bike-Sales-Data-analysis-dashboard">
+<img src="https://img.shields.io/badge/🚀_VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Bike Sales Repository"/>
+</a>
+</p>
+
+👥 05. EMPLOYEE DATA ANALYSIS DASHBOARD
+
+Tech Stack: Microsoft Excel | HR Analytics | Pivot Tables | Pivot Charts
+
+An interactive HR Analytics dashboard designed to analyze employee demographics, workforce distribution, and employee attrition patterns.
+
+✨ Key Features
+Total employees and attrition KPIs.
+Department-wise attrition analysis.
+Job-role and education analysis.
+Gender and age-group distribution.
+Interactive filters and slicers.
+Workforce insights and reporting.
+
+Skills: HR Analytics, Data Visualization, KPI Reporting, Excel Dashboard Development, and Business Intelligence.
+
+<p>
+<a href="https://github.com/varnitmehra/Employee-Data-Analysis">
+<img src="https://img.shields.io/badge/🚀_VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Employee Analytics Repository"/>
+</a>
+</p>
+
+🦠 06. COVID-19 DATA ANALYSIS DASHBOARD
+
+Tech Stack: Microsoft Excel | Data Analysis | Data Visualization
+
+An interactive Excel dashboard designed to analyze COVID-19 statistics across Indian states and provide an overview of pandemic-related trends.
+
+✨ Key Features
+Total COVID-19 cases.
+Total recoveries and deaths.
+Active cases analysis.
+State-wise comparisons.
+Highest and lowest affected states.
+Interactive charts and KPI cards.
+
+Skills: Data Cleaning, Excel Analytics, Dashboard Design, KPI Reporting, and Data Visualization.
+
+<p>
+<a href="https://github.com/varnitmehra/COVID-19-Data-Analysis-Dashboard">
+<img src="https://img.shields.io/badge/🚀_VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View COVID Dashboard Repository"/>
+</a>
+</p>
+
+📈 AREAS OF INTEREST
+Domain	Skills & Technologies
+Artificial Intelligence	Google Gemini API, AI-powered applications
+Python Development	Python, Flask, Pandas, NumPy
+Data Analytics	Data Cleaning, EDA, Data Transformation
+Database Management	SQL, MySQL, SQLite
+Business Intelligence	Power BI, Tableau, Excel
+Data Visualization	Interactive Dashboards, KPI Reporting
+Web Development	HTML, CSS, Flask, Jinja2
+📊 GITHUB STATISTICS
+
+<p align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=varnitmehra&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varnitmehra&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=varnitmehra&theme=tokyonight&hide_border=true" />
+</p>
+
+<div align="center">
+
+🤝 LET'S CONNECT!
+
+Have an interesting idea or opportunity? Let's connect!
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=varnitmehra31@gmail.com" target="_blank">
+<img src="https://img.shields.io/badge/GMAIL-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact via Gmail"/>
+</a>
+
+<a href="https://www.linkedin.com/in/varnit-mehra/" target="_blank">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+</a>
+
+<br/><br/>
+
+💡 LEARN • BUILD • ANALYZE • INNOVATE
+
+Thanks for visiting my profile!
+
+⭐ Feel free to explore my repositories.
+
+Always learning, always building. 🚀
+
+</div>
