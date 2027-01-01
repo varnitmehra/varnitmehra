@@ -254,4 +254,4 @@ Have an interesting idea or opportunity? Let's connect!
 
 <br/><br/>
 
-<h3><strong>💡 LE
+<h3><strong>
