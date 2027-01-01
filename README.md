@@ -13,6 +13,10 @@ Turning Ideas into Intelligent Applications and Data into Insights.
 <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
 </a>
 
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=varnitmehra&label=PROFILE+VIEWS&color=blue&style=for-the-badge" alt="Profile Views"/>
+
 </div>
 
 <h1><strong>👨‍💻 ABOUT ME</strong></h1>
@@ -142,116 +146,4 @@ Tableau dashboards and data storytelling.
 Skills: Python, SQL, EDA, Statistical Analysis, Data Visualization, and Dashboard Development.
 
 <p>
-<a href="https://github.com/varnitmehra/Movie-Analysis-Interactive-Dashboard">
-<img src="https://img.shields.io/badge/🚀_VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View IMDb Movies Repository"/>
-</a>
-</p>
-
-<h2><strong>🚴 04. BIKE SALES DATA ANALYSIS DASHBOARD</strong></h2>
-
-Tech Stack: Microsoft Excel | Pivot Tables | Pivot Charts | Slicers
-
-An interactive Excel dashboard developed to analyze customer demographics and purchasing behavior to identify factors influencing bike sales.
-
-<h3><strong>✨ Key Features</strong></h3>
-
-Customer demographic analysis.
-Income versus bike purchase analysis.
-Age-group segmentation.
-Commute-distance analysis.
-Regional sales comparisons.
-Interactive Pivot Tables, Charts, and Slicers.
-
-Skills: Data Cleaning, Data Transformation, Exploratory Data Analysis, Business Analytics, and Dashboard Design.
-
-<p>
-<a href="https://github.com/varnitmehra/Bike-Sales-Data-analysis-dashboard">
-<img src="https://img.shields.io/badge/🚀_VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Bike Sales Repository"/>
-</a>
-</p>
-
-<h2><strong>👥 05. EMPLOYEE DATA ANALYSIS DASHBOARD</strong></h2>
-
-Tech Stack: Microsoft Excel | HR Analytics | Pivot Tables | Pivot Charts
-
-An interactive HR Analytics dashboard designed to analyze employee demographics, workforce distribution, and employee attrition patterns.
-
-<h3><strong>✨ Key Features</strong></h3>
-
-Total employees and attrition KPIs.
-Department-wise attrition analysis.
-Job-role and education analysis.
-Gender and age-group distribution.
-Interactive filters and slicers.
-Workforce insights and reporting.
-
-Skills: HR Analytics, Data Visualization, KPI Reporting, Excel Dashboard Development, and Business Intelligence.
-
-<p>
-<a href="https://github.com/varnitmehra/Employee-Data-Analysis">
-<img src="https://img.shields.io/badge/🚀_VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Employee Analytics Repository"/>
-</a>
-</p>
-
-<h2><strong>🦠 06. COVID-19 DATA ANALYSIS DASHBOARD</strong></h2>
-
-Tech Stack: Microsoft Excel | Data Analysis | Data Visualization
-
-An interactive Excel dashboard designed to analyze COVID-19 statistics across Indian states and provide an overview of pandemic-related trends.
-
-<h3><strong>✨ Key Features</strong></h3>
-
-Total COVID-19 cases.
-Total recoveries and deaths.
-Active cases analysis.
-State-wise comparisons.
-Highest and lowest affected states.
-Interactive charts and KPI cards.
-
-Skills: Data Cleaning, Excel Analytics, Dashboard Design, KPI Reporting, and Data Visualization.
-
-<p>
-<a href="https://github.com/varnitmehra/COVID-19-Data-Analysis-Dashboard">
-<img src="https://img.shields.io/badge/🚀_VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View COVID Dashboard Repository"/>
-</a>
-</p>
-
-<h1><strong>📈 AREAS OF INTEREST</strong></h1>
-
-Domain	Skills & Technologies
-Artificial Intelligence	Google Gemini API, AI-powered applications
-Python Development	Python, Flask, Pandas, NumPy
-Data Analytics	Data Cleaning, EDA, Data Transformation
-Database Management	SQL, MySQL, SQLite
-Business Intelligence	Power BI, Tableau, Excel
-Data Visualization	Interactive Dashboards, KPI Reporting
-Web Development	HTML, CSS, Flask, Jinja2
-
-<h1><strong>📊 GITHUB STATISTICS</strong></h1>
-
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=varnitmehra&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varnitmehra&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=varnitmehra&theme=tokyonight&hide_border=true" />
-</p>
-
-<div align="center">
-
-<h1><strong>🤝 LET'S CONNECT!</strong></h1>
-
-Have an interesting idea or opportunity? Let's connect!
-
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=varnitmehra31@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/GMAIL-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact via Gmail"/>
-</a>
-
-<a href="https://www.linkedin.com/in/varnit-mehra" target="_blank">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
-</a>
-
-<br/><br/>
-
-<h3><strong>
+<a href="https://github.com/varnitmehra/Movie
